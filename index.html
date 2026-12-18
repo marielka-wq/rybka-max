@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061e35">
+  <meta name="description" content="Рыбный центр — свежая рыба, морепродукты, икра и деликатесы.">
+  <title>Рыбный центр — лучшее из моря</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="top-line">
+    <span>〰</span>
+    <span>Лучшее из моря — на вашем столе</span>
+    <span>〰</span>
+  </div>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="#home">
+        <span class="logo-icon">🐟</span>
+        <span class="logo-text">
+          <strong>Рыбный центр</strong>
+          <small>РЫБА · МОРЕПРОДУКТЫ · ДЕЛИКАТЕСЫ</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button class="header-cart" type="button" onclick="document.querySelector('#cart').scrollIntoView({behavior:'smooth'})">
+          🛒 Корзина (<span id="header-cart-count">0</span>)
+        </button>
+        <button class="admin-open-button" id="admin-open-button" type="button">
+          ⚙ Администратор
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <div class="hero-label">ВЫБОР С ЛЮБОВЬЮ К МОРЮ</div>
+        <h1>Вдохновение<br>в каждом <span>вкусе.</span></h1>
+        <p>Откройте для себя мир свежей рыбы, морепродуктов и деликатесов.</p>
+
+        <a class="hero-button" href="#catalog">
+          Открыть каталог <span>→</span>
+        </a>
+
+        <div class="hero-note">
+          <i></i>
+          Удобный заказ онлайн
+        </div>
+      </div>
+
+      <div class="hero-bottom-label">
+        СВЕЖЕСТЬ МОРЯ — РЫБНЫЙ ЦЕНТР
+      </div>
+    </section>
+
+    <section class="advantages">
+      <div class="advantage-item">
+        <span class="advantage-icon">🐟</span>
+        <div>
+          <strong>Морской ассортимент</strong>
+          <small>Рыба и морепродукты</small>
+        </div>
+      </div>
+
+      <div class="advantage-item">
+        <span class="advantage-icon">🛍️</span>
+        <div>
+          <strong>Простой заказ</strong>
+          <small>Покупки в пару кликов</small>
+        </div>
+      </div>
+
+      <div class="advantage-item">
+        <span class="advantage-icon">🚚</span>
+        <div>
+          <strong>Удобное получение</strong>
+          <small>Доставка или самовывоз</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">НАША ПОДБОРКА</span>
+          <h2>Вкус моря — на вашем столе</h2>
+          <p>Выбирайте продукты для повседневного ужина и особенных случаев.</p>
+        </div>
+        <span class="heading-decoration">НАШ АССОРТИМЕНТ</span>
+      </div>
+
+      <div class="search-wrap">
+        <span>⌕</span>
+        <input id="search-input" class="search-input" type="search" placeholder="Найти любимый продукт...">
+      </div>
+
+      <div class="category-list">
+        <button class="category-button active" data-category="all" type="button">Все товары</button>
+        <button class="category-button" data-category="fish" type="button">🐟 Рыба</button>
+        <button class="category-button" data-category="seafood" type="button">🦐 Морепродукты</button>
+        <button class="category-button" data-category="delicacies" type="button">🥫 Икра и деликатесы</button>
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="sea-banner">
+      <div class="sea-banner-content">
+        <span class="banner-label">ВКУС НАСТОЯЩЕГО МОРЯ</span>
+        <h2>Маленькое удовольствие,<br>большое впечатление.</h2>
+        <p>Любимые морские вкусы для вашего стола.</p>
+        <a class="banner-link" href="#catalog">
+          Выбрать продукты <span>→</span>
+        </a>
+      </div>
+      <div class="sea-banner-symbol">〰</div>
+    </section>
+
+    <section class="cart-section" id="cart">
+      <div class="cart-heading">
+        <div class="cart-icon">🛒</div>
+        <div>
+          <span class="eyebrow">ВАШ ВЫБОР</span>
+          <h2>Корзина</h2>
+          <p>Проверьте выбранные продукты перед оформлением.</p>
+        </div>
+      </div>
+
+      <div class="cart-items" id="cart-items">
+        <p>Корзина пока пустая. Добавьте товары из каталога.</p>
+      </div>
+
+      <div class="cart-bottom">
+        <div class="cart-total-block">
+          <span>Итого к оплате</span>
+          <strong id="cart-total">0 ₽</strong>
+        </div>
+        <a class="checkout-link" href="#checkout">
+          Перейти к оформлению <span>→</span>
+        </a>
+      </div>
+
+      <p class="demo-note">
+        Демонстрационные товары и цены. Итоговая стоимость уточняется при подтверждении заказа.
+      </p>
+    </section>
+
+    <section class="checkout" id="checkout">
+      <div class="checkout-intro">
+        <div class="checkout-icon">📋</div>
+        <span class="eyebrow">ПОСЛЕДНИЙ ШАГ</span>
+        <h2>Оформим ваш заказ</h2>
+        <p>Оставьте контактные данные и выберите удобный способ получения.</p>
+        <div class="checkout-promise">
+          🛡 Данные используются только для демонстрации оформления заказа.
+        </div>
+      </div>
+
+      <form id="checkout-form" class="checkout-form">
+        <div class="form-field">
+          <label for="customer-name">Ваше имя</label>
+          <input id="customer-name" type="text" placeholder="Как к вам обращаться?" required>
+        </div>
+
+        <div class="form-field">
+          <label for="customer-phone">Номер телефона</label>
+          <input id="customer-phone" type="tel" placeholder="+7 900 000-00-00" required>
+        </div>
+
+        <div class="form-field">
+          <label for="delivery-type">Способ получения</label>
+          <select id="delivery-type" required>
+            <option value="delivery">Доставка</option>
+            <option value="pickup">Самовывоз</option>
+          </select>
+        </div>
+
+        <div class="form-field" id="address-field">
+          <label for="customer-address">Адрес доставки</label>
+          <input id="customer-address" type="text" placeholder="Улица, дом, квартира">
+        </div>
+
+        <div class="form-field form-field-wide">
+          <label for="customer-comment">Комментарий к заказу</label>
+          <input id="customer-comment" type="text" placeholder="Ваши пожелания (необязательно)">
+        </div>
+
+        <button class="submit-order" type="submit">
+          Подтвердить заказ <span>→</span>
+        </button>
+      </form>
+
+      <div id="order-result" class="order-result"></div>
+    </section>
+
+    <section class="admin-panel" id="admin-panel" hidden>
+      <div class="admin-heading">
+        <div>
+          <span class="eyebrow">УПРАВЛЕНИЕ МАГАЗИНОМ</span>
+          <h2>Панель администратора</h2>
+          <p>Управление товарами и просмотр демонстрационных заказов.</p>
+        </div>
+        <button class="admin-close-button" id="admin-close-button" type="button">Закрыть ✕</button>
+      </div>
+
+      <div class="admin-card">
+        <h3 id="admin-form-title">Добавить товар</h3>
+
+        <form id="admin-product-form" class="admin-form">
+          <input type="hidden" id="admin-edit-id">
+
+          <div class="form-field">
+            <label for="admin-name">Название товара</label>
+            <input id="admin-name" type="text" placeholder="Например, Форель" required>
+          </div>
+
+          <div class="form-field">
+            <label for="admin-price">Цена</label>
+            <input id="admin-price" type="number" min="1" step="1" placeholder="1200" required>
+          </div>
+
+          <div class="form-field">
+            <label for="admin-unit">Единица измерения</label>
+            <select id="admin-unit">
+              <option value="кг">кг</option>
+              <option value="шт.">шт.</option>
+              <option value="упак.">упак.</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="admin-category">Категория</label>
+            <select id="admin-category">
+              <option value="fish">Рыба</option>
+              <option value="seafood">Морепродукты</option>
+              <option value="delicacies">Икра и деликатесы</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="admin-emoji">Значок товара</label>
+            <input id="admin-emoji" type="text" value="🐟">
+          </div>
+
+          <div class="form-field">
+            <label for="admin-image">Ссылка на фотографию</label>
+            <input id="admin-image" type="url" placeholder="https://...">
+          </div>
+
+          <div class="form-field form-field-wide">
+            <label for="admin-description">Описание товара</label>
+            <textarea id="admin-description" rows="3" placeholder="Краткое описание товара"></textarea>
+          </div>
+
+          <div class="admin-form-actions">
+            <button class="admin-save-button" id="admin-save-button" type="submit">Добавить товар</button>
+            <button class="cancel-button" id="admin-cancel-button" type="button" hidden>Отмена</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-card">
+        <h3>Товары магазина</h3>
+        <div id="admin-product-list"></div>
+      </div>
+
+      <div class="admin-card">
+        <h3>Заказы покупателей</h3>
+        <div id="admin-order-list"></div>
+      </div>
+
+      <p class="demo-note">
+        Демонстрационная панель. Данные хранятся только в этом браузере и не передаются в магазин.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="footer-logo" href="#home">
+        <span>🐟</span>
+        <div>
+          <strong>Рыбный центр</strong>
+          <small>МОРЕ ВКУСА У ВАС ДОМА</small>
+        </div>
+      </a>
+
+      <div class="footer-center">
+        <strong>Демонстрационная версия интернет-магазина</strong>
+        <span>© 2026 Рыбный центр</span>
+      </div>
+
+      <div class="footer-waves">〰 〰 〰</div>
+    </div>
+  </footer>
+
+</body>
+</html>
